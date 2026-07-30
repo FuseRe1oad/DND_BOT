@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+dist/
+build/
+*.egg
+*.egg-info/
+*.whl
+*.tar.gz
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Файлы окружения
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Директории с данными (рабочая папка и логи)
+workspace/
+logs/
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Временные файлы
+*.tmp
+*.temp
+*.cache
+*.pyc
+*.pyd
+
+# Отчёты и покрытие
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter Notebooks (опционально)
+.ipynb_checkpoints/
+
+# Файлы сборки
+*.so
+*.dylib
+*.dll
+
+# Прочее
+*.bak
+*.orig
+*.rej
+
+vk_histories.json

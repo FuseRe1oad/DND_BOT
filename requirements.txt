@@ -1,0 +1,8 @@
+gigachat==0.1.43
+python-dotenv==1.0.0
+scikit-learn==1.5.0
+requests==2.31.0
+aiofiles==23.2.1
+vk-api==11.9.9
+datasets>=2.18.0          # ← НОВОЕ: для загрузки датасетов
+pandas>=2.0.0             # ← НОВОЕ: для работы с данными
